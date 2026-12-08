@@ -61,7 +61,7 @@ jobs:
 
       - name: Smoke test (batch macro)
         working-directory: build-ci
-        run: ../scripts/run-isolated.sh micromamba geant4-baseLab ./baseLab -b run.mac
+        run: ../scripts/run-isolated.sh micromamba geant4-baseLab ./baseLab -b run-simple.mac
 
       - name: Smoke test (decay-enabled Cs-137)
         run: ./scripts/run-isolated.sh micromamba geant4-baseLab ./build-ci/baseLab -r on -b macros/run-decay-cs137.mac

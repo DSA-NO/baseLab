@@ -37,6 +37,7 @@ set(BASELAB_REQUIRED_MACROS
   init_vis.mac
   vis.mac
   run.mac
+  run-simple.mac
   source-co60.mac
 )
 
